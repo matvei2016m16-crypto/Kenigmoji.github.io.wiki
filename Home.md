@@ -1,4 +1,6 @@
 Welcome to the Kenigmoji wiki!
+
+***
 Kenigmoji
 ========
 
@@ -9,6 +11,8 @@ Some people prefer the flat cartoon design and the FOSS license with actual acce
 Therefore, we created a fork of Kinemaster version 2.2.7 as Kenigmoji with initial version 2.3. 
 The artwork of this second generation of the web's first complete open source emoji set is and will stay 100% free.
 
+***
+
 Differences from KineMaster
 -----------------------------
 
@@ -17,6 +21,8 @@ SVG is its native format. Everything else is derived from that.
 
 As of its initial release in August 2024, Kenigmoji did not contain any additional artwork.
 
+
+***
 ### Additions
 
 ![](https://raw.githubusercontent.com/Kenigmoji/kenig-emoji/refs/heads/main/png/128/emoji_u1f6d8.png) 
